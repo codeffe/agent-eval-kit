@@ -1,0 +1,2 @@
+{"id": "q1", "query": "What is the refund policy?", "retrieved_ids": ["policy-refunds", "faq"], "relevant_ids": ["policy-refunds"], "answer": "Refunds within 30 days.", "cited_ids": ["policy-refunds"]}
+{"id": "q2", "query": "How do I reset my password?", "retrieved_ids": ["account-help", "security"], "relevant_ids": ["security"], "answer": "Use the reset link.", "cited_ids": ["security"]}
