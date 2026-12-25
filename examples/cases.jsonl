@@ -1,2 +1,2 @@
-{"id": "q1", "query": "What is the refund policy?", "retrieved_ids": ["policy-refunds", "faq"], "relevant_ids": ["policy-refunds"], "answer": "Refunds within 30 days.", "cited_ids": ["policy-refunds"]}
-{"id": "q2", "query": "How do I reset my password?", "retrieved_ids": ["account-help", "security"], "relevant_ids": ["security"], "answer": "Use the reset link.", "cited_ids": ["security"]}
+{"question": "Capital of France?", "retrieved": ["doc-1", "doc-2"], "relevant": ["doc-1"], "answer": "The capital is Paris [doc-1].", "contexts": ["Paris is the capital of France."], "latency_ms": 820, "cost_usd": 0.004}
+{"question": "What is the refund policy?", "retrieved": ["policy-refunds", "faq"], "relevant": ["policy-refunds"], "answer": "Refunds are available within 30 days [policy-refunds].", "contexts": ["Refunds are available within 30 days of purchase."], "latency_ms": 640, "cost_usd": 0.003}
