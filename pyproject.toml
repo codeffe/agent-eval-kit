@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-eval-kit"
+version = "0.1.0"
+description = "Dependency-free RAG/agent evaluation toolkit: recall@k, MRR, nDCG, citation groundedness, CI gates."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Prafull Dhiman"}]
+keywords = ["rag", "llm-evaluation", "agents"]
+dependencies = []
+
+[project.scripts]
+agent-eval = "agent_eval_kit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
